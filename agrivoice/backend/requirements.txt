@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+ghana-nlp
+pydantic
+python-multipart
+google-genai
